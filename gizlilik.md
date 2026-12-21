@@ -4,9 +4,9 @@ title: Gol Labirenti - Gizlilik Politikası
 
 # Gol Labirenti - Gizlilik Politikası
 
-Son güncelleme: 16 Kasım 2026 · [English](privacy.html)
+Son güncelleme: 21 Aralık 2026 · [English](privacy.html)
 
-Gol Labirenti tek başına oynanan bir bulmaca oyunudur. Kişisel verilerinizi toplamayız veya satmayız. İsteğe bağlı ödüllü reklamlar Google AdMob tarafından gösterilir; aşağıdaki "Reklamlar" bölümüne bakın.
+Gol Labirenti tek başına oynanan bir bulmaca oyunudur. Kişisel verilerinizi toplamayız veya satmayız; yalnızca anonim kullanım verisi gönderilir (aşağıya bakın). İsteğe bağlı ödüllü reklamlar Google AdMob tarafından gösterilir; aşağıdaki "Reklamlar" bölümüne bakın.
 
 ## Cihazınızda saklananlar
 
@@ -22,7 +22,11 @@ Game Center'a giriş yaptıysanız skorlarınız ve başarımlarınız Apple'ın
 
 ## Satın alımlar
 
-Uygulama içi satın alımlar Apple tarafından işlenir. Ödeme bilgilerinizi görmeyiz.
+Uygulama içi satın alımlar Apple (App Store) veya Google (Google Play) tarafından işlenir. Ödeme bilgilerinizi görmeyiz.
+
+## Anonim kullanım verisi
+
+Bölümleri dengelemek için oyun, TelemetryDeck (Almanya) aracılığıyla anonim kullanım sinyalleri gönderir: hangi bölümün oynandığı, kaç vuruşta bittiği, ödüllü reklam izlenip izlenmediği, satın alma yapılıp yapılmadığı, uygulama sürümü, işletim sistemi sürümü, cihaz modeli ve dil. Sizi tanımlayan bir bilgi gönderilmez; cihazınızda rastgele üretilen bir kimlik yalnızca geri döndürülemez şekilde karıştırılmış (hash) olarak kullanılır. Bu veriler izleme veya reklam için kullanılmaz ve başka hiçbir veriyle birleştirilmez. Ayarlar › Anonim kullanım verisi anahtarıyla istediğiniz zaman kapatabilirsiniz.
 
 ## Reklamlar
 

@@ -4,9 +4,9 @@ title: Goal Maze - Privacy Policy
 
 # Goal Maze - Privacy Policy
 
-Last updated: 16 November 2026 · [Türkçe](gizlilik.html)
+Last updated: 21 December 2026 · [Türkçe](gizlilik.html)
 
-Goal Maze (Gol Labirenti) is a single-player puzzle game. We do not collect or sell your personal data. Optional rewarded ads are served by Google AdMob; see "Ads" below.
+Goal Maze (Gol Labirenti) is a single-player puzzle game. We do not collect or sell your personal data; only anonymous usage data is sent (see below). Optional rewarded ads are served by Google AdMob; see "Ads" below.
 
 ## Stored on your device
 
@@ -22,7 +22,11 @@ If you are signed in to Game Center, your scores and achievements are sent to Ap
 
 ## Purchases
 
-In-app purchases are processed by Apple. We never see your payment details.
+In-app purchases are processed by Apple (App Store) or Google (Google Play). We never see your payment details.
+
+## Anonymous usage data
+
+To balance the levels, the game sends anonymous usage signals through TelemetryDeck (Germany): which level was played, in how many kicks, whether a rewarded ad was watched or a purchase was made, the app version, the operating system version, the device model and the language. Nothing that identifies you is sent; a random ID created on your device is used only in irreversibly hashed form. This data is not used for tracking or advertising and is not combined with any other data. You can turn it off at any time under Settings › Anonymous usage data.
 
 ## Ads
 
